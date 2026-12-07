@@ -179,19 +179,19 @@ def print_colored(text: str, color: str = Colors.WHITE):
 
 
 def print_success(text: str):
-    print_colored(f"[JXE OK] {text}", Colors.GREEN)
+    print_colored(f"[AIMBOT OK] {text}", Colors.GREEN)
 
 
 def print_error(text: str):
-    print_colored(f"[JXE ERR] {text}", Colors.RED)
+    print_colored(f"[AIMBOT ERR] {text}", Colors.RED)
 
 
 def print_warning(text: str):
-    print_colored(f"[JXE WARN] {text}", Colors.YELLOW)
+    print_colored(f"[AIMBOT WARN] {text}", Colors.YELLOW)
 
 
 def print_info(text: str):
-    print_colored(f"[JXE INFO] {text}", Colors.CYAN)
+    print_colored(f"[AIMBOT INFO] {text}", Colors.CYAN)
 
 
 # ==================== BOT STATE ====================
@@ -2694,7 +2694,7 @@ async def api_register(request):
     users[u] = {
         "password": _hash_password(p),
         "is_admin": False,
-        "credits": 20,
+        "credits": 0,
         "guilds": [],
         "created": time.time(),
     }
